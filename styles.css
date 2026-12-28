@@ -15,3 +15,17 @@ main{max-width:1440px;margin:auto;padding:48px clamp(20px,4vw,58px) 70px}.eyebro
 .preset-panel{gap:12px}.preset-name,.preset-panel select{width:100%;border:1px solid #394037;background:#222720;border-radius:8px;padding:10px 11px;color:var(--text);font:12px var(--sans);outline:none}.preset-name::placeholder{color:#777f73}.preset-name:focus,.preset-panel select:focus{border-color:var(--lime)}.preset-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}.preset-action{border:1px solid #394037;background:#222720;border-radius:7px;padding:8px 5px;color:#c6cbc0;font-size:11px}.preset-action:hover:not(:disabled){border-color:#71894b;color:var(--lime)}.preset-action:disabled{opacity:.4;cursor:not-allowed}.preset-action.danger:hover:not(:disabled){border-color:#79543f;color:#ffb28d}.preset-status{min-height:1.5em}.preset-save{width:100%}@media(max-width:850px){.preset-panel{grid-column:1/-1}}
 
 .controls>.reset+.preset-panel{border-top:1px solid var(--line);padding-top:18px}
+
+.fretboard-view{gap:2px;padding:2px}.fretboard-view button{padding:5px 8px;font-size:10px}
+
+.triad-panel.advanced-triads.active{border:1px solid var(--line);background:var(--panel);border-radius:13px;padding:18px;margin-top:15px;display:grid;grid-template-columns:1fr 1.15fr 1.45fr 1.6fr;gap:16px;align-items:start}
+.triad-panel>.triad-panel-heading{grid-column:1/-1;grid-row:1}
+.triad-panel>.triad-base{grid-column:1;grid-row:2}
+.triad-panel>.triad-strings{grid-column:2;grid-row:2}
+.triad-panel>.triad-add{grid-column:3;grid-row:2;display:flex;flex-direction:column;gap:10px}
+.triad-panel>.triad-list-area{grid-column:4;grid-row:2;display:flex;flex-direction:column;gap:10px;min-width:0}
+.triad-panel .triad-panel-heading .section-label{margin-bottom:5px}
+.triad-panel .triad-strings .segmented{flex-wrap:wrap}
+.triad-panel .triad-strings .segmented button{min-width:calc(50% - 3px)}
+@media(max-width:850px){.triad-panel.advanced-triads.active{grid-template-columns:repeat(2,minmax(0,1fr))}.triad-panel>.triad-panel-heading{grid-column:1/-1;grid-row:auto}.triad-panel>.triad-base,.triad-panel>.triad-strings,.triad-panel>.triad-add,.triad-panel>.triad-list-area{grid-column:auto;grid-row:auto}.triad-panel>.triad-add,.triad-panel>.triad-list-area{grid-column:1/-1}}
+@media(max-width:540px){.triad-panel.advanced-triads.active{display:flex;flex-direction:column;align-items:stretch}.triad-panel>.triad-add,.triad-panel>.triad-list-area{width:100%}}
